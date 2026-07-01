@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large vector indices
+vectors.json
+vectors_backup.json
+
+# Local evaluation results
+ragas_eval_results.json
+
+# Text outputs / logs
+ingest_output.txt
+*.log
+
+# IDEs and local settings
+.idea/
+.vscode/
+.gemini/
+.antigravity/
+.antigravityignore
